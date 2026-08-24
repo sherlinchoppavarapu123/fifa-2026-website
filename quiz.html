@@ -1,0 +1,60 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FIFA Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>FIFA Quiz</h1>
+</nav>
+
+<section class="quiz">
+    <h2>FIFA World Cup Quiz</h2>
+
+    <div class="quiz-card">
+        <h3>Question 1</h3>
+        <p>Who won the FIFA World Cup 2022?</p>
+
+        <button onclick="alert('✅ Correct Answer! Argentina won the World Cup 2022')">
+    Argentina
+</button>
+
+<button onclick="alert('❌ Wrong Answer!')">
+    France
+</button>
+
+<button onclick="alert('❌ Wrong Answer!')">
+    Brazil
+</button>
+
+<button onclick="alert('❌ Wrong Answer!')">
+    Germany
+</button>
+    </div>
+
+</section>
+
+<p id="result"></p>
+
+<script>
+function checkAnswer(correct){
+    let result = document.getElementById("result");
+
+    if(correct){
+        result.innerHTML = "✅ Correct Answer!";
+        result.style.color = "lime";
+    }
+    else{
+        result.innerHTML = "❌ Wrong Answer!";
+        result.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
